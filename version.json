@@ -1,6 +1,6 @@
 {
   "version": "1.12.88-tm",
-  "url": "https://henryvuduc.github.io/CamDash/1.12.88-tm/camdash.tar.gz",
-  "sha256": "",
+  "url": "https://henryvuduc.github.io/camdash/camdash.tar.gz",
+  "sha256": "7757160c7a43d3c1b077e3bd15376a1f2077b3d31907313be04ce81f2b9dd126",
   "notes": "Nối nút cập nhật trong panel"
 }
