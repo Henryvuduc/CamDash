@@ -1,6 +1,6 @@
 {
-  "version": "1.12.91-tm",
+  "version": "1.12.92-tm",
   "url": "https://henryvuduc.github.io/CamDash/camdash.tar.gz",
-  "sha256": "d24ec3b4f452bbb66bef15a14914eefa1826033166ccd076e402f146d8f0a5f5",
-  "notes": "Het database is locked: moi lenh ghi xep hang qua khoa chung"
+  "sha256": "df44eb5f64715cae8641830c3b5581a712cdc4600f32e5ee833e8b1dc6541f23",
+  "notes": "Kiem tra cap nhat: them timeout 15s, khong treo 'Dang kiem tra'"
 }
