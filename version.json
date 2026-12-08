@@ -1,6 +1,6 @@
 {
-  "version": "1.12.88-tm",
-  "url": "https://henryvuduc.github.io/camdash/camdash.tar.gz",
-  "sha256": "7757160c7a43d3c1b077e3bd15376a1f2077b3d31907313be04ce81f2b9dd126",
-  "notes": "Nối nút cập nhật trong panel"
+  "version": "1.12.89-tm",
+  "url": "https://henryvuduc.github.io/CamDash/camdash.tar.gz",
+  "sha256": "c2760b5ed5042299fbeecd015f152ba82c8491d8631299b9addf2d760c195f34",
+  "notes": "Vá lỗi database is locked (WAL + timeout)"
 }
