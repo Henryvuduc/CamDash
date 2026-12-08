@@ -1,6 +1,6 @@
 {
-  "version": "1.12.89-tm",
+  "version": "1.12.91-tm",
   "url": "https://henryvuduc.github.io/CamDash/camdash.tar.gz",
-  "sha256": "c2760b5ed5042299fbeecd015f152ba82c8491d8631299b9addf2d760c195f34",
-  "notes": "Vá lỗi database is locked (WAL + timeout)"
+  "sha256": "d24ec3b4f452bbb66bef15a14914eefa1826033166ccd076e402f146d8f0a5f5",
+  "notes": "Het database is locked: moi lenh ghi xep hang qua khoa chung"
 }
